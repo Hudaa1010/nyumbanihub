@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Properties | NyumbaHub</title>
+  <meta name="description" content="Search and filter properties for rent and sale across Tanzania.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="properties">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero"><div class="container"><h1>Properties</h1><p>Search homes, apartments, commercial space and land across Tanzania. Listings shown here are demonstration samples.</p></div></section>
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <form class="filter-bar" id="filterForm" aria-label="Filter properties">
+          <div class="field"><label for="fQ">Search</label><input id="fQ" type="search" placeholder="Title or area, e.g. Masaki"></div>
+          <div class="field"><label for="fListing">Buy or rent</label><select id="fListing"><option value="">Buy or rent</option><option value="sale">Buy</option><option value="rent">Rent</option></select></div>
+          <div class="field"><label for="fType">Type</label><select id="fType"><option value="">All types</option><option value="House">House</option><option value="Apartment">Apartment</option><option value="Commercial">Commercial</option><option value="Land">Land</option></select></div>
+          <div class="field"><label for="fCity">Location</label><select id="fCity"><option value="">All locations</option><option value="Dar es Salaam">Dar es Salaam</option><option value="Arusha">Arusha</option><option value="Dodoma">Dodoma</option><option value="Mwanza">Mwanza</option><option value="Zanzibar">Zanzibar</option></select></div>
+          <div class="field"><label for="fMin">Min price (TZS)</label><input id="fMin" type="number" min="0" step="50000" placeholder="0"></div>
+          <div class="field"><label for="fMax">Max price (TZS)</label><input id="fMax" type="number" min="0" step="50000" placeholder="Any"></div>
+          <button type="button" class="btn btn-outline" id="resetFilters">Reset</button>
+        </form>
+        <p class="count" id="resultCount" aria-live="polite"></p>
+        <div class="grid" id="propertyGrid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/property-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/properties.js"></script>
+</body>
+</html>

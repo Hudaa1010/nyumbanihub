@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>List Your Property | NyumbaHub</title>
+  <meta name="description" content="Submit your house, apartment, commercial property or land to NyumbaHub.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="list">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero"><div class="container"><h1>List your property</h1><p>Owners and agents can submit a property using the form below.</p></div></section>
+    <section class="section">
+      <div class="container" style="max-width:820px">
+        <p class="notice" style="margin-bottom:24px"><b>Frontend prototype.</b> Submissions are saved only in this browser using localStorage, and appear on the Properties page for you alone. A real platform needs a backend and database to store listings, images and user accounts.</p>
+        <form class="form-card" id="listForm" novalidate>
+          <div class="form-row">
+            <div class="field"><label for="lName">Full name</label><input id="lName" type="text" autocomplete="name" required></div>
+            <div class="field"><label for="lPhone">Phone number</label><input id="lPhone" type="tel" data-phone autocomplete="tel" placeholder="+255 7XX XXX XXX" required></div>
+          </div>
+          <div class="field"><label for="lEmail">Email</label><input id="lEmail" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="lTitle">Property title</label><input id="lTitle" type="text" placeholder="e.g. 3-bedroom house with garden" required></div>
+          <div class="form-row">
+            <div class="field"><label for="lCity">City</label><select id="lCity" required><option value="">Select city</option><option value="Dar es Salaam">Dar es Salaam</option><option value="Arusha">Arusha</option><option value="Dodoma">Dodoma</option><option value="Mwanza">Mwanza</option><option value="Zanzibar">Zanzibar</option></select></div>
+            <div class="field"><label for="lArea">Area or neighbourhood</label><input id="lArea" type="text" placeholder="e.g. Mikocheni" required></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="lType">Property type</label><select id="lType" required><option value="">Select type</option><option value="House">House</option><option value="Apartment">Apartment</option><option value="Commercial">Commercial</option><option value="Land">Land</option></select></div>
+            <div class="field"><label for="lListing">Sale or rent</label><select id="lListing" required><option value="">Select</option><option value="sale">For sale</option><option value="rent">For rent (per month)</option></select></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="lPrice">Price (TZS)</label><input id="lPrice" type="number" min="1" step="1000" required></div>
+            <div class="field"><label for="lSize">Size (m²)</label><input id="lSize" type="number" min="1" required></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="lBeds">Bedrooms</label><input id="lBeds" type="number" min="0" placeholder="0 for land"></div>
+            <div class="field"><label for="lBaths">Bathrooms</label><input id="lBaths" type="number" min="0" placeholder="0 for land"></div>
+          </div>
+          <div class="field"><label for="lDesc">Description</label><textarea id="lDesc" rows="5" minlength="30" placeholder="Describe the property, its surroundings and what is included." required></textarea></div>
+          <div class="field"><label for="lImages">Property images (up to 4)</label><input id="lImages" type="file" accept="image/*" multiple></div>
+          <div class="previews" id="previews" aria-live="polite"></div>
+          <button type="submit" class="btn btn-primary">Submit property</button>
+          <p class="form-status" id="formStatus" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

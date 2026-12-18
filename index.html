@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NyumbaHub | Find a Place You'll Love to Call Home</title>
+  <meta name="description" content="Browse houses, apartments, commercial property and land for rent or sale across Tanzania.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Find a Place You'll Love to Call Home.</h1>
+        <p class="lead">Search houses, apartments, commercial space and land for rent or sale, from Dar es Salaam to Zanzibar.</p>
+        <form class="search-box" action="properties.html" method="get" aria-label="Search properties">
+          <div class="field"><label for="hListing">Buy or rent</label><select id="hListing" name="listing"><option value="">Buy or rent</option><option value="sale">Buy</option><option value="rent">Rent</option></select></div>
+          <div class="field"><label for="hType">Property type</label><select id="hType" name="type"><option value="">All types</option><option value="House">House</option><option value="Apartment">Apartment</option><option value="Commercial">Commercial</option><option value="Land">Land</option></select></div>
+          <div class="field"><label for="hCity">Location</label><select id="hCity" name="city"><option value="">All locations</option><option value="Dar es Salaam">Dar es Salaam</option><option value="Arusha">Arusha</option><option value="Dodoma">Dodoma</option><option value="Mwanza">Mwanza</option><option value="Zanzibar">Zanzibar</option></select></div>
+          <div class="field"><label for="hMin">Min price (TZS)</label><input id="hMin" name="min" type="number" min="0" step="50000" placeholder="0"></div>
+          <div class="field"><label for="hMax">Max price (TZS)</label><input id="hMax" name="max" type="number" min="0" step="50000" placeholder="Any"></div>
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2>Featured properties</h2><a class="btn btn-outline" href="properties.html">View all properties</a></div>
+        <div class="grid" id="featuredGrid"></div>
+        <p class="notice" style="margin-top:28px">All listings on this website are demonstration samples, not real offers.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head"><h2>Browse by category</h2><p>Start with the kind of property you need.</p></div>
+        <div class="cols-4">
+          <a class="cat" href="properties.html?type=House"><h3>Houses</h3><p data-count-type="House"></p></a>
+          <a class="cat" href="properties.html?type=Apartment"><h3>Apartments</h3><p data-count-type="Apartment"></p></a>
+          <a class="cat" href="properties.html?type=Commercial"><h3>Commercial</h3><p data-count-type="Commercial"></p></a>
+          <a class="cat" href="properties.html?type=Land"><h3>Land</h3><p data-count-type="Land"></p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2>Why choose NyumbaHub</h2><p>A simpler, clearer way to find property in Tanzania.</p></div>
+        <div class="cols-4">
+          <div class="point"><h3>Clear pricing</h3><p>Every price is in Tanzanian shillings, with rent shown per month.</p></div>
+          <div class="point"><h3>Local areas</h3><p>Search the neighbourhoods people actually use, from Masaki to Nungwi.</p></div>
+          <div class="point"><h3>Direct contact</h3><p>Message an agent or owner by form or WhatsApp from any listing.</p></div>
+          <div class="point"><h3>Made for every device</h3><p>Browse comfortably on a phone, tablet or computer.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head"><h2>How it works</h2></div>
+        <div class="cols-3">
+          <div class="step"><span class="step-n">1</span><h3>Search</h3><p>Choose rent or buy, a property type, a location and your budget.</p></div>
+          <div class="step"><span class="step-n">2</span><h3>Compare</h3><p>Open listings to see photos, size, amenities and the agent's details.</p></div>
+          <div class="step"><span class="step-n">3</span><h3>Get in touch</h3><p>Contact the agent or owner to arrange a viewing.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>Own or manage a property?</h2>
+        <p>Add your property to NyumbaHub and reach people who are searching for their next home.</p>
+        <a class="btn btn-light" href="list-property.html">List Your Property</a>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/property-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/properties.js"></script>
+</body>
+</html>
